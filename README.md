@@ -33,18 +33,6 @@ Now skip every quote from your CEO. **How much of your story is still there?**
 
 [Read the full article →](./articles/a-press-release-isnt-a-kpi.md)
 
-## Tools I’m building for communications teams
-
-### Who should get this pitch?
-
-In a media CRM built on [Twenty](https://github.com/twentyhq/twenty), I’m building search in Hebrew and English. Type **כתבי נדל״ן בכלכליסט** (real estate reporters at Calcalist) and the search picks out the role, beat and publication.
-
-What if two publications sound the same in Hebrew? [Read my note on ambiguous names](./search.md).
-
-### Does this story need an alert?
-
-The same story can arrive through a newsletter and a social post with different tracking links. My Python monitor strips tracking tags to catch repeats. Claude scores new mentions for importance, and the monitor sends an email when the score reaches a set threshold.
-
 ## Let’s Connect
 
 Always happy to talk about marketing, technology, creative ideas and interesting problems.
