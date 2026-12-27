@@ -44,3 +44,9 @@ What if two publications sound the same in Hebrew? [Read my note on ambiguous na
 ### Does this story need an alert?
 
 The same story can arrive through a newsletter and a social post with different tracking links. My Python monitor strips tracking tags to catch repeats. Claude scores new mentions for importance, and the monitor sends an email when the score reaches a set threshold.
+
+## Let’s Connect
+
+Always happy to talk about marketing, technology, creative ideas and interesting problems.
+
+[LinkedIn ↗](https://www.linkedin.com/in/tal-savir/)　[Get in touch ↗](https://www.linkedin.com/in/tal-savir/overlay/contact-info/)
