@@ -13,6 +13,18 @@
 
 I help brands reach new audiences, shape the story behind a launch and decide what to say in a crisis.
 
+## Writing & Perspectives
+
+### A press release isn’t a KPI
+
+Your CEO is thrilled. Your investors are forwarding the TechCrunch link. Your PR agency has already put it on the first slide of the monthly report.
+
+Now skip every quote from your CEO. **How much of your story is still there?**
+
+`PR Measurement` `Brand Strategy` `Message Pull-Through`
+
+[Read the full article →](./articles/a-press-release-isnt-a-kpi.md)
+
 ## Tools I’m building for communications teams
 
 ### Who should get this pitch?
