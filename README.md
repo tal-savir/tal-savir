@@ -11,7 +11,15 @@
 </picture>
 </p>
 
-I help brands reach new audiences, shape the story behind a launch and decide what to say in a crisis.
+## About Me
+
+My career has been an unusual mix of public diplomacy, global crisis communications, marketing and technology.
+
+I’ve spent years helping people figure out what to say, when to say it and occasionally when to say nothing at all.
+
+I also make things. Campaigns, commercials, brand identities, software, AI agents and the occasional side project that gets wildly out of hand.
+
+I’m an AI-native marketer with a soft spot for good design, difficult problems and people who are genuinely good at what they do.
 
 ## Writing & Perspectives
 
