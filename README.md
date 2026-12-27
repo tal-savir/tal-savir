@@ -33,6 +33,16 @@ Now skip every quote from your CEO. **How much of your story is still there?**
 
 [Read the full article →](./articles/a-press-release-isnt-a-kpi.md)
 
+### Marketing Title Inflation
+
+The CEO wants enterprise buyers to trust the company. Sales wants more qualified prospects. Product wants a clearer pitch.
+
+Everyone agrees on hiring a Head of Marketing. **Who gets the new hire’s Monday morning?**
+
+`Marketing Strategy` `Hiring` `Leadership`
+
+[Read the full article →](./articles/marketing-title-inflation.md)
+
 ## Let’s Connect
 
 Always happy to talk about marketing, technology, creative ideas and interesting problems.
