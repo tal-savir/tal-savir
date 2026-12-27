@@ -11,7 +11,7 @@
 </picture>
 </p>
 
-## About Me
+## Hi, I am Tal
 
 My career has been an unusual mix of public diplomacy, global crisis communications, marketing and technology.
 
