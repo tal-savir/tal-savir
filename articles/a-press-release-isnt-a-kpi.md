@@ -1,3 +1,5 @@
+![A turquoise waveform emerges from layers of torn newspaper clippings.](../assets/signal-vs-noise.png)
+
 # A press release isn’t a KPI
 
 *How to tell whether your message made it into the coverage.*
